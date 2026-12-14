@@ -1,28 +1,28 @@
 ## 👋 Hey there! I'm Wynona Toby  <img src="https://komarev.com/ghpvc/?username=wynona-toby&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 
-🎨 UI/UX Designer | 🧠 Data Science Enthusiast | 🐍 Python Developer | ✍️ Passionate Creative Writer 
+🧠 Data Science Enthusiast | 🎨 UI/UX Designer | 🐍 Python Developer | ✍️ Passionate Creative Writer 
 
 ---
 
 ### 📊 GitHub Stats  
 <div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=wynona-toby&theme=dark&hide_border=false" height="160px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wynona-toby&theme=dark&hide_border=false&layout=compact" height="160px" />
+  <img src="profile/streak.svg">
 </div>
 
 ---
 
 ### 🔭 Currently Working On  
+- 🤖 **LLMs, AI Agents & RAG:** Building intelligent, context-aware applications and autonomous workflows 
 - 🚀 **Rain and Flood Prediction:** Leveraging advanced machine learning models and real-time data for accurate weather and flood forecasting.
-- 📦 **Supply Chain Optimization:** Using data science to improve logistics, minimize delays, and forecast demand more effectively.
 - 🎨 **UI/UX Projects:** Designing responsive, user-centric interfaces with Figma for web and mobile platforms.
 
 ---
 
 ### 🌱 Currently Learning  
+- ⏳ **Time Series Forecasting:** Mastering statistical and deep learning techniques for modeling temporal data and predicting future trends.
+- 🔍 **Agents & LLMs:** Exploring multi-agent orchestration, prompt engineering, and fine-tuning techniques for custom AI apps.
 - 🧠 **Explainable AI:** Making ML models interpretable and trustworthy using SHAP, LIME, and XAI best practices.
-- 📈 **Real-Time Data Analytics:** Building streaming pipelines and dashboards using PowerBI and Tableu.
-- 🔍 **Large Language Models (LLMs):** Exploring prompt engineering, Gemini, and fine-tuning techniques for custom AI apps.
+- 📈 **Real-Time Data Analytics:** Building streaming pipelines and dashboards using PowerBI and Tableau.
 
 ---
 
